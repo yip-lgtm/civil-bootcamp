@@ -1,554 +1,737 @@
-# MIT_CEE_Core — Core Coursework (Choose One Track)
-**MIT Course 1-ENG | 54–66 Units (CORE) + 48–60 Units (REs)**
+# MIT CEE Core — 核心課程深度導讀（Course 1-ENG）
+
+> **定位**：這不是一張選課清單，而是一張「如何用兩至三年，把自己訓練成哪一種工程師」的決策地圖。
+> MIT 土木與環境工程（Civil and Environmental Engineering, CEE）本科的核心階段要求每位學生在三條
+> Core Subject Areas（核心學科方向）之中**只選一條**深入，同時用 Restricted Electives（限制選修，
+> 下稱 REs）在該方向內再專精。原文給出的體量是：**54–66 Units CORE + 48–60 Units REs**。
+> 本導讀保留原文的全部課程連結與事實，刪去空泛模板，補上選軌的機制、算例、學術脈絡與自學路徑，
+> 讓讀者在點開任何一條 Track 之前，先知道自己在用什麼換什麼。
 
 ---
 
-The Core is the specialization phase of the CEE undergraduate program. Every
-student **chooses one** of three Core Subject Areas. Each Track has:
+## 0. 先讀這一節：三條軌道到底在分什麼？
 
-- **54–66 Units Core Coursework (CORE):** the foundational subjects of the area
-- **48–60 Units Restricted Electives (REs):** deeper specialization within the area
+很多新生以為三條軌道的分別是「喜歡水、喜歡樓、喜歡車」。這是表層。真正的分別是三種不同的
+**被問責方式（accountability）**與三種不同的**失敗形態（failure mode）**：
 
-## Choose ONE
+- **Track 1 — Environment（環境）**：你對一個開放系統負責。污染物、病原體、營養鹽與熱量在水、土、
+  空氣與生物之間流動，邊界畫在哪裡本身就是一個科學與政治決定。失敗往往是慢的、分散的、累積的：
+  一條河的溶氧在十年間悄悄跌破魚類存活線，沒有一刻「倒塌」，但損害不可逆。
+- **Track 2 — Mechanics & Materials（力學與材料）**：你對一個可界定的承載系統負責。荷載路徑
+  （load path）必須連續，材料本構（constitutive behaviour）必須可預測，安全係數必須對得起人命。
+  失敗往往是快的、集中的、可歸因的：一根柱屈曲、一條焊縫脆斷，責任鏈可以追到計算書某一頁。
+- **Track 3 — Energy, Transportation & Societal Systems（能源、交通與社會系統）**：你對一個由人
+  的行為反饋塑造的系統負責。你修一條路，交通量會自己長出來；你補貼一種能源，市場與電網會重新
+  定價。失敗往往是「工程上成功、系統上失敗」：每段路都暢通，整個城市卻更塞、更排碳、更不公平。
 
-| # | Track | Sub-areas |
-|---|---|---|
-| 1 | [Environment](./Track_1_Environment/00_INDEX.md) | Environmental life sciences · Fluids and transport engineering |
-| 2 | [Mechanics & Materials](./Track_2_Mechanics_Materials/00_INDEX.md) | Structural Design · Materials |
-| 3 | [Energy, Transportation & Societal Systems](./Track_3_Energy_Transportation_Societal_Systems/00_INDEX.md) | Transportation and Urban Systems · Energy Systems |
+理解這一點，選軌就不再是選科目，而是選你願意長期面對哪一種不確定性：環境軌面對**過程不確定性**
+（反應速率、氣候、微生物群落），力學軌面對**抗力不確定性**（材料離散、施工缺陷、極端荷載），
+系統軌面對**行為不確定性**（需求彈性、政策反應、人的適應）。三者都要建模，但模型錯了之後，
+誰來埋單、多久才知道錯，完全不同。這也是為什麼 MIT 要把 Core 設計成「選一條」而不是「三條都
+淺嘗」：工程判斷力來自在同一種失敗形態裡反覆被現實糾正，而不是來自知識面的廣度本身。
 
-## Source
+### 0.1 體量算術：102–126 Units 是什麼概念？
 
-[MIT CEE Undergraduate Program](https://cee.mit.edu/education/undergraduate/)
-[SMD Track](https://cee.mit.edu/structural-mechanics-and-design-smd-track/)
+先把原文數字算清楚。CORE 54–66 Units 加 REs 48–60 Units，合計 **102–126 Units**。MIT 的
+Unit 大致對應一學期內每週約一小時的總投入（上課、實驗與自習合計，屬約數，各科實際負荷差異
+很大）。若以常見的 12-Unit 一科粗算，CORE 約等於 4.5–5.5 科，REs 約等於 4–5 科，整個 Core
+階段約 8.5–10.5 科的深度投入。換句話說，這不是「修幾門興趣課」，而是把本科後半段的大部分
+可支配學分押在一個方向上。
 
-## Self-study path
+$$
+U_{\text{total}} = U_{\text{CORE}} + U_{\text{RE}} \in [54+48,\; 66+60] = [102,\; 126]\ \text{Units}
+$$
 
-1. **Year 2:** Sample one course from each Track to feel the difference
-2. **End of Year 2:** Declare a Track
-3. **Year 3+:** Complete CORE + REs in the chosen Track
-4. **Year 4:** Capstone design / thesis
-5. **Post-grad:** [MEng SMD](../MIT_CEE_MEng_SMD/00_INDEX.md) is the natural continuation
-   for the Mechanics & Materials track
+單位：Units（MIT 學分單位）。這個區間的寬度（24 Units，約兩科）本身有資訊：下限是「達標的
+專精」，上限是「把 REs 全部用來加深同一子領域」。自學者應把下限當作及格線，把多出的約兩科
+當作策略儲備——要麼補數學／計算短板，要麼提前修研究所先修科，要麼跨軌修一科「對照組」課程，
+用來檢驗自己是否選錯。後文詳解 1 會用加權評分把這個取捨算給你看。
 
+### 0.2 課程連結清單（保留原文）
 
----
-
-## 深入 1：CORE_DEEPDIVE_ONE — 核心概念
-**Deep Dive I**
-
-### 1.1 Bilingual 概念對照
-
-| English | 中英對照 | Definition | 物理意義 / 工程應用 |
+| # | Track（軌道） | Sub-areas（子領域） | 連結 |
 |---|---|---|---|
-| Core concepts | Core concepts | Core definition | 核心定義 |
-| Methods | Methods | Application | 應用 |
-| Applications | Applications | Limitation | 限制 |
-| Mathematical formulation | 數學形式 | Key equation | 關鍵方程 |
+| 1 | Environment（環境） | Environmental life sciences（環境生命科學）· Fluids and transport engineering（流體與輸運工程） | [Track 1 INDEX](./Track_1_Environment/00_INDEX.md) |
+| 2 | Mechanics & Materials（力學與材料） | Structural Design（結構設計）· Materials（材料） | [Track 2 INDEX](./Track_2_Mechanics_Materials/00_INDEX.md) |
+| 3 | Energy, Transportation & Societal Systems（能源、交通與社會系統） | Transportation and Urban Systems（交通與城市系統）· Energy Systems（能源系統） | [Track 3 INDEX](./Track_3_Energy_Transportation_Societal_Systems/00_INDEX.md) |
 
-### 1.2 Key Derivation
+延伸與來源（原文連結，一併保留）：
 
-For Course, the fundamental relationships are:
-$$f(x) = \text{key equation}, \quad x = \text{variable}$$
+- 研究生延續（力學軌的自然下一步）：[MEng SMD](../MIT_CEE_MEng_SMD/00_INDEX.md)
+  （Structural Mechanics and Design，結構力學與設計碩士）
+- 官方來源：[MIT CEE Undergraduate Program](https://cee.mit.edu/education/undergraduate/)
+- 官方來源：[SMD Track](https://cee.mit.edu/structural-mechanics-and-design-smd-track/)
 
-This arises from Core concepts applied to the engineering system.
+> 提醒：學分要求與軌道名稱以 MIT CEE 官方頁面當年公布為準；本導讀的數字來自原文索引，
+> 自學規劃時應再核對官方頁，避免用舊學年的要求安排新學年的課表。
 
-### 1.3 Engineering Applications
+### 0.3 原文自學路徑（保留並加註）
 
-- Real-world implementation
-- Design codes and standards
-- Computational tools
+1. **Year 2（二年級）**：每條軌道各試一科，感受差別。——加註：試的不是「好不好玩」，而是
+   「這科的作業在懲罰哪一種粗心」。環境科懲罰單位與邊界條件，力學科懲罰符號與荷載路徑，
+   系統科懲罰把人當常數的假設。你最受得了哪種懲罰，往往比你最喜歡哪個題目更能預測適配度。
+2. **End of Year 2（二年級末）**：宣告軌道。——加註：宣告不是終身判決，而是先修鏈的起點；
+   越晚宣告，CORE 的先修序列越容易在三年級擠成一團。
+3. **Year 3+（三年級起）**：完成所選軌道的 CORE + REs。——加註：先修鏈長的科目（例如需要
+   流體力學打底的輸運課、需要材料力學打底的結構課）要排在前面，REs 填縫，不要倒過來。
+4. **Year 4（四年級）**：Capstone design / thesis（畢業設計／論文）。——加註：Capstone 是
+   三條軌道共同的「整合考試」：它考的不是單科知識，而是你能否在成本、法規、安全與溝通之間
+   做可辯護的取捨。
+5. **Post-grad（畢業後）**：MEng SMD 是 Mechanics & Materials 軌的自然延續。——加註：環境與
+   系統軌的同學則多走向環境工程、交通、能源政策等研究所方向；選軌時若已心儀某個研究所，
+   應倒推其先修要求，而不是畢業前才發現缺一科。
 
-```mermaid
-graph TD
-    A[Input: Core concepts] --> B[Analysis]
-    B --> C[Decision]
-    C --> D[Approach 1]
-    C --> E[Approach 2]
-    C --> F[Approach 3]
-    D --> G[Output]
-    E --> G
-    F --> G
-```
-
----
-
-## 深入 2：CORE_DEEPDIVE_TWO — 方法論
-**Deep Dive II**
-
-### 2.1 Method selection
-
-| Method | 適用情境 | Pros | Cons |
-|---|---|---|---|
-| Analytical | 解析 | Exact | Limited geometry |
-| Numerical | 數值 | General | Approximate |
-| Experimental | 實驗 | Real | Expensive |
-| Empirical | 經驗 | Fast | Limited range |
-
-### 2.2 Decision flow
-
-```mermaid
-flowchart TD
-    Start[Problem] --> Q{Complexity}
-    Q -->|Low| Anal[Analytical solution]
-    Q -->|Medium| Semi[Semi-analytical]
-    Q -->|High| Num[Numerical FEM or FVM]
-    Q -->|Real system| Exp[Experimental]
-    Anal --> V[Verify with code]
-    Semi --> V
-    Num --> V
-    Exp --> V
-```
-
-### 2.3 Standards and codes
-
-- ACI, AISC, Eurocode
-- Building codes (IBC, etc.)
-- Industry best practices
-
----
-
-## 深入 3：CORE_DEEPDIVE_THREE — 分析技術
-**Deep Dive III**
-
-### 3.1 Statistical methods
-
-For uncertainty analysis: Monte Carlo, sensitivity, FOSM.
-
-```mermaid
-graph TD
-    A[Input distribution] --> B[Sampling]
-    B --> C[MC simulation]
-    C --> D[Output statistics]
-    D --> E[Reliability index]
-    E --> F[Pass]
-    F --> G[Design OK]
-    F --> H[Redesign]
-```
-
-### 3.2 Optimization
-
-- LP, NLP
-- Gradient-based, metaheuristic
-- Multi-objective Pareto
-
----
-
-## 深入 4：Design Process
-**Deep Dive IV**
-
-### 4.1 Design workflow
-
-Concept → Preliminary → Detailed → Construction → Operation.
-
-### 4.2 Design criteria
-
-- Safety (LRFD, ASD)
-- Serviceability
-- Durability
-- Sustainability
-
-```mermaid
-graph LR
-    A[Requirements] --> B[Loads]
-    B --> C[Analysis]
-    C --> D[Design]
-    D --> E[Check]
-    E -->|Fail| B
-    E -->|Pass| F[Document]
-```
-
----
-
-## 深入 5：Modern Trends
-**Deep Dive V**
-
-- BIM integration
-- AI/ML in design
-- Digital twins
-- Sustainability, LCA
-- Resilient design
-
-```mermaid
-graph TD
-    A[Traditional] --> B[BIM era]
-    B --> C[AI-assisted]
-    C --> D[Digital twin]
-    D --> E[Autonomous design]
-```
-
----
-
-## 自測 1：Derive core relationship
-**Answer:** Starting from definitions, derive the key equation. Verify units and limits.
-
-**Engineering implication:** Apply to design check, code compliance.
-
-## 自測 2：Identify failure mode
-**Answer:** List 3-5 failure modes, rank by likelihood × consequence.
-
-**Engineering implication:** Inform design, maintenance, monitoring.
-
-## 自測 3：Estimate order of magnitude
-**Answer:** Quick back-of-envelope check using characteristic values.
-
-**Engineering implication:** Sanity check before detailed analysis.
-
-## 自測 4：Compare to code requirement
-**Answer:** Apply ACI/AISC/Eurocode, compute utilization ratio.
-
-**Engineering implication:** Pass/fail design verification.
-
-## 自測 5：Compute reliability
-**Answer:** $\beta = (\mu - R)/\sigma$ for lognormal, find P_f.
-
-**Engineering implication:** LRFD calibration, risk-informed design.
-
-## 自測 6：Design optimization
-**Answer:** Define objective, constraints, solve via LP/NLP.
-
-**Engineering implication:** Cost-effective, sustainable design.
-
-## 自測 7：Sensitivity analysis
-**Answer:** $\partial f/\partial x_i$, rank by importance.
-
-**Engineering implication:** Identify critical parameters, reduce uncertainty.
-
-## 自測 8：Life-cycle assessment
-**Answer:** Cradle-to-grave, compute GWP, embodied carbon.
-
-**Engineering implication:** Sustainable design, climate goals.
-
-## 自測 9：Risk assessment
-**Answer:** Hazard × vulnerability × exposure, compute risk.
-
-**Engineering implication:** Resilience planning, mitigation.
-
-## 自測 10：Communication
-**Answer:** Technical writing, visualization, presentation to stakeholders.
-
-**Engineering implication:** Effective engineering practice.
-
----
-
-## 📊 Diagram 1: Course Concept Map
 ```mermaid
 mindmap
-    root((Course))
-      Core
-        Concepts
-      Methods
-        Analytical
-        Numerical
-      Applications
-        Design
-        Analysis
-      Standards
-        ACI AISC
-      Modern
-        BIM AI
-```
-
-## 📊 Diagram 2: Method Selection
-```mermaid
-flowchart TD
-    A[Engineering problem] --> B[Type]
-    B -->|Static| C[Static analysis]
-    B -->|Dynamic| D[Modal, response spectrum]
-    B -->|Nonlinear| E[Newton-Raphson, arc-length]
-    C --> F[Linear elastic]
-    D --> G[Damping, mode shapes]
-    E --> H[Material or geometric]
-```
-
-## 📊 Diagram 3: Design Process
-```mermaid
-graph LR
-    A[Client need] --> B[Concept]
-    B --> C[Preliminary]
-    C --> D[Detailed]
-    D --> E[Construction]
-    E --> F[Operation]
-    F --> G[Decommission]
-```
-
-## 📊 Diagram 4: Risk-Reliability
-```mermaid
-graph TD
-    A[Uncertainty] --> B[Risk level]
-    B -->|Low| C[Deterministic]
-    B -->|Medium| D[Semi-probabilistic]
-    B -->|High| E[Full probabilistic]
-    C --> F[Factor of safety]
-    D --> G[LRFD partial factors]
-    E --> H[Monte Carlo, FORM]
-```
-
-## 📊 Diagram 5: Modern Tools
-```mermaid
-graph TD
-    A[Modern tools] --> B[BIM: Revit, ArchiCAD]
-    A --> C[FEA: ANSYS, ABAQUS]
-    A --> D[ML: Surrogate, optimization]
-    A --> E[OpenSees, SAP2000]
-    A --> F[Python ecosystem]
+  root((MIT CEE Core))
+    Track 1 Environment
+      環境生命科學
+      流體與輸運
+      慢而分散的失敗
+    Track 2 Mechanics and Materials
+      結構設計
+      材料
+      快而集中的失敗
+    Track 3 Energy Transportation Societal
+      交通與城市系統
+      能源系統
+      系統層面的失敗
+    共同底座
+      數學與計算
+      不確定性與可靠性
+      設計與溝通
 ```
 
 ---
 
-## 總結
+## 1. 中英對照雙語表（Bilingual Glossary）
 
-1. **Core concepts** — Core concepts 嘅 foundation
-2. **Methods** — analytical + numerical + experimental
-3. **Applications** — design, analysis, retrofit
-4. **Standards** — codes, best practices
-5. **Future** — BIM, AI, sustainability, resilience
+下表不是翻譯練習：右欄「判讀要點」指出每個詞在三條軌道裡的用法差異。讀任何一條 Track 的
+INDEX 前先掃一遍，能省下大量「同一個詞、不同意思」的誤會。
 
-**自學建議** — Pair with: relevant textbook + MIT OCW + software tutorials (Python, FEA, BIM).
-
-
-
-
-
-
-# 核心心智模型深化（中英對照）
-
-## 1. Core concepts — Core concept
-
-### 1.1 Three-process physical essence
-For Bilingual 概念對照, Core concepts governs the system behavior. Description of Core concepts with bilingual explanation.
-
-### 1.2 Non-dimensional numbers
-Key dimensionless groups that determine regime: Peclet, Damköhler, Reynolds, Froude, etc.
-
-### 1.3 Engineering consequences
-Real-world implications for design, monitoring, intervention.
-
-### 1.4 How experts use this model
-Decision flow, scaling laws, expert intuition.
-
-### 1.5 Deep test questions
-- Derive scaling law
-- Identify regime from data
-- Apply to design case
-
-### 1.6 Diagram
-```mermaid
-graph TD
-    A[Input: Core concepts] --> B[Analysis]
-    B --> C[Decision]
-    C --> D[Approach 1]
-    C --> E[Approach 2]
-    C --> F[Approach 3]
-    D --> G[Output]
-    E --> G
-    F --> G
-```
-
-## 2. Methods — Methods
-
-### 2.1 Method selection
-| Method | 適用情境 | Pros | Cons |
+| English | 中文 | Definition（定義） | 判讀要點 / 三軌差異 |
 |---|---|---|---|
-| Analytical | 解析 | Exact | Limited geometry |
-| Numerical | 數值 | General | Approximate |
-| Experimental | 實驗 | Real | Expensive |
-| Empirical | 經驗 | Fast | Limited range |
+| Core Subject Area | 核心學科方向 | 本科專精階段三選一的方向 | 選的是失敗形態與問責方式，不只是題材 |
+| Restricted Elective (RE) | 限制選修 | 須在指定清單內選的進階課 | 用來加深子領域或補短板，不要隨機填滿 |
+| Load path | 荷載路徑 | 力從作用點傳到地基的連續路線 | 力學軌核心；環境／系統軌的對應物是質量／資金流路徑 |
+| Constitutive model | 本構模型 | 材料應力—應變（或通量—梯度）關係 | 鋼、混凝土、土壤、膜材料各有其適用域 |
+| Transport phenomena | 輸運現象 | 動量、熱量、質量的傳遞 | 環境軌的流體與污染物擴散共用同一套方程骨架 |
+| Residence time | 停留時間 | 流體／物質在反應器或水體中的平均逗留時間 | 環境軌設計反應池體積的第一把尺 |
+| Reliability index β | 可靠度指標 | 抗力與荷載效應均值差除以合成標準差 | 三軌通用；β 每差 1，失效概率差約一個數量級 |
+| Limit state | 極限狀態 | 結構／系統不再滿足某功能要求的臨界狀態 | 分承載能力極限與正常使用極限，勿混為一談 |
+| Serviceability | 正常使用性 | 撓度、裂縫、振動等不倒塌但影響使用的指標 | 力學軌常被新手忽略，實務糾紛卻多源於此 |
+| Induced demand | 誘發需求 | 供給增加引來的新增需求 | 系統軌核心；修路治塞的反直覺機制 |
+| Capacity factor | 容量因子 | 實際發電量與滿載發電量之比 | 能源系統比較風、光、核、氣的第一個數字 |
+| Life-cycle assessment (LCA) | 生命週期評估 | 從搖籃到墳墓的環境影響盤查 | 三軌都要會；邊界劃定決定結論，須申報 |
+| Embodied carbon | 蘊含碳 | 建材生產與施工階段的碳排放 | 與運行碳（operational carbon）分開報告 |
+| Resilience | 韌性 | 受擾後恢復功能的速度與完整程度 | 不等於強度；強而脆的系統韌性可以很差 |
+| Externality | 外部性 | 未反映在價格中的第三方成本／收益 | 系統軌與環境軌的共同語言：污染、擁堵、噪音 |
+| Factor of safety | 安全係數 | 抗力與需求之比的保守裕度 | 現代規範多拆成分項係數（partial factors） |
+| Calibration | 校準／標定 | 用數據調整模型參數至吻合觀測 | 校準過的模型不等於驗證過的模型，須分開報告 |
+| Sensitivity analysis | 敏感度分析 | 逐一擾動輸入，看輸出變化排序 | 決定「下一步該量測什麼」，三軌通用 |
+| Capstone | 畢業綜合設計 | 整合多科知識的期末設計／論文 | 考取捨與辯護，不考背誦 |
+| Prerequisite chain | 先修鏈 | 科目之間的先後依賴序列 | 選軌時機的真正約束；鏈越長越要早宣告 |
 
-### 2.2 Decision flow
+---
+
+## 2. 核心心智模型（5 個）
+
+以下五個模型是讀懂三條軌道的共同底座。每個模型都給出：它主張什麼、機制是什麼、一個可算的
+例子、以及它在哪裡會失效。把五個模型裝進腦子，再去讀各 Track 的科目清單，你看到的就不再是
+一串課名，而是一串「用哪個模型處理哪種不確定性」的安排。
+
+### 模型一：守恆 + 本構 + 邊界條件（Conservation, Constitution, Boundaries）
+
+**主張**：幾乎所有 CEE 問題都能拆成三件事——什麼量守恆（質量、動量、能量、電荷、車輛數），
+材料／介質如何回應（本構關係），以及邊界上發生什麼（邊界與初始條件）。方程的骨架由守恆律
+給出，血肉由本構給出，命運常由邊界條件決定。
+
+**機制**：以一維污染物輸運為例，守恆律說「濃度變化 = 流入 − 流出 + 反應生成」；本構關係說
+「擴散通量正比於濃度梯度」（Fick 定律）且「對流速度由流場給定」；邊界條件說「上游排放口濃度
+是多少、下游是否反射」。三者缺一，模型就不可解或解錯。結構力學同理：平衡（守恆）+ 應力應變
+關係（本構）+ 支座與荷載（邊界）。交通流同理：車輛守恆 + 速度—密度關係（本構的類比）+
+匝道匯入（邊界）。
+
+$$
+\frac{\partial C}{\partial t} + u\frac{\partial C}{\partial x}
+= D\frac{\partial^2 C}{\partial x^2} - kC
+$$
+
+單位：C 為濃度（mg/L 或 kg/m³），u 為流速（m/s），D 為擴散／彌散係數（m²/s），
+k 為一階衰減速率（1/s），x 為距離（m），t 為時間（s）。左邊是「跟著水走的變化」，
+右邊第一項是擴散抹平梯度，第二項是反應消耗。
+
+**算例直覺**：若 u = 0.5 m/s、k = 0.1 /day（換算約 1.16×10⁻⁶ /s），污染團走 10 km 需
+20,000 s（約 5.6 小時），衰減因子 exp(−kt) = exp(−0.023) ≈ 0.977——幾乎沒衰減。結論：
+在這條河的尺度上，靠自然衰減救不了下游取水口，必須在源頭削減或在中途攔截。這個判斷不需要
+跑數值模型，守恆加數量級就夠了。
+
+**失效處**：當本構關係本身隨狀態改變（土壤液化、混凝土開裂後剛度驟降、駕駛人改道），線性
+疊加失效，必須用非線性或耦合模型。此時「先算哪個」不再無關緊要，迭代與收斂性成為新問題。
+
+### 模型二：荷載路徑與最弱環節（Load Path and the Weakest Link）
+
+**主張**：系統的強度由最弱環節決定，系統的行為由路徑的連續性決定。力學軌最直觀：樓板把荷載
+給樑，樑給柱，柱給基礎，基礎給地層；任何一環斷了，整條路徑改道或崩潰。環境軌的對應物是
+「污染路徑」：源頭 → 介質 → 受體，治理可以在任一環節下手，成本差異巨大。系統軌的對應物是
+「資金與責任路徑」：誰付錢、誰維護、誰在出事時負責，路徑斷裂處就是公共設施年久失修的起點。
+
+**機制**：串聯系統的可靠度是各環節可靠度的乘積，因此環節越多、越平均，系統越脆弱；並聯
+（冗餘）則相反。Karl Terzaghi 1925 年出版《Erdbaumechanik》（土力學）奠定有效應力概念時，
+本質上就是在指出：地基這條路徑的最後一環不是「土的總重量」，而是「顆粒骨架承受的有效應力」，
+水壓分擔的那部分不提供抗剪強度。認錯路徑，安全係數算得再精確也是假的。
+
+$$
+\sigma' = \sigma - u
+$$
+
+單位：σ′ 為有效應力（kPa），σ 為總應力（kPa），u 為孔隙水壓力（kPa）。
+例：地下 5 m 處總應力約 5 m × 18 kN/m³ = 90 kPa，若水位在地表，孔壓約 5 × 9.81 ≈ 49 kPa，
+有效應力只剩約 41 kPa——不到總應力一半。這解釋了為什麼抽水、降雨入滲能讓原本穩定的邊坡滑動：
+總重量沒變，路徑裡「真正承力」的那部分被水壓偷走了。
+
+**失效處**：冗餘設計可以讓最弱環節不再致命（超靜定結構、雙迴路供水、多路徑路網），但冗餘
+本身有成本，且共同原因失效（同一場地震、同一批劣質材料）會讓「並聯」同時斷裂，乘積公式
+過於樂觀。
+
+### 模型三：不確定性要定價，不要假裝不存在（Price the Uncertainty）
+
+**主張**：工程設計不是求「正確答案」，而是在不確定性下做可辯護的決策。現代規範把不確定性
+拆開定價：荷載係數放大需求，抗力係數折減能力，可靠度指標 β 把兩者合成一個可比較的數字。
+三條軌道只是不確定性的來源不同：材料離散、氣候變異、行為彈性。
+
+**機制**：以最簡化的正態近似為例，抗力 R 與荷載效應 S 各有均值與標準差，安全裕度
+M = R − S，β = μ_M / σ_M，失效概率 P_f ≈ Φ(−β)。β 從 2.0 升到 3.0，P_f 從約 2.3%
+降到約 0.13%，差了約 17 倍；這就是為什麼規範對「倒塌會死很多人」的結構要求更高的 β。
+
+$$
+\beta = \frac{\mu_R - \mu_S}{\sqrt{\sigma_R^2 + \sigma_S^2}}, \qquad
+P_f \approx \Phi(-\beta)
+$$
+
+單位：μ、σ 與 R、S 同單位（例如 kN 或 kN·m），β 與 P_f 無量綱。
+算例：μ_R = 500 kN、σ_R = 50 kN、μ_S = 300 kN、σ_S = 60 kN，則
+β = 200 / √(2500+3600) = 200 / 78.1 ≈ 2.56，P_f ≈ 0.52%。若把施工品質管好、σ_R 降到
+25 kN，β = 200 / √(625+3600) = 200 / 65 ≈ 3.08，P_f ≈ 0.10%。注意：均值沒變，只靠
+「減少離散」就把失效概率降到約五分之一——品質管制的價值可以用這條式子直接向業主解釋。
+
+**失效處**：β 只處理「已知的未知」（參數離散），處理不了「未知的未知」（沒想到的失效模式、
+荷載型態改變、氣候非平穩）。因此規範之外還需要構造細節、冗餘與監測，這些是對模型邊界的
+保險，而不是模型的裝飾。
+
+### 模型四：反饋與誘發效應（Feedback and Induced Effects）
+
+**主張**：你介入的系統會回應你的介入。修路誘發車流，堤防誘發 floodplain 開發（堤防效應，
+levee effect），節能燈具省下的電費可能被用來開更久的冷氣（反彈效應，rebound effect）。
+忽略反饋的設計在圖紙上最優，在現實中系統性落空。
+
+**機制**：交通工程用 BPR（Bureau of Public Roads）函數描述行程時間隨流量上升而惡化；
+但若需求本身是行程時間的函數，均衡點會移動。Jane Jacobs 1961 年在《The Death and Life of
+Great American Cities》中批評以車流暢通為唯一目標的都市更新，Elinor Ostrom 1990 年在
+《Governing the Commons》中證明公共資源的治理規則本身會改變使用者的行為——兩者從不同學科
+指向同一機制：規則與基礎設施不是中性的背景，而是行為的塑造者。
+
+$$
+t = t_0\left[1 + \alpha\left(\frac{v}{c}\right)^{\beta}\right],
+\qquad \alpha = 0.15,\ \beta = 4\ \text{（BPR 常用參數）}
+$$
+
+單位：t、t₀ 為行程時間（min），v 為流量（veh/h），c 為容量（veh/h），v/c 無量綱。
+算例：v/c = 1.0 時 t = 1.15 t₀；v/c = 1.2 時 t = t₀[1 + 0.15 × 2.074] ≈ 1.31 t₀。
+若擴容使 c 提高 20%，短期 v/c 從 1.2 降回 1.0，時間省約 12%；但若誘發需求在數年內把 v
+也推高 20%，v/c 回到 1.2，時間回到原點，剩下的只有更高的總排放與維護費。這不是說不該擴容，
+而是說擴容的效益評估必須把需求彈性寫進模型，並與收費、公交等需求側手段比較。
+
+**失效處**：反饋的強度與時滯因地而異；在需求剛性（例如唯一跨海通道的貨運）或反饋被定價
+機制截斷（擁堵費）時，靜態模型反而夠用。把反饋當萬能解釋、拒絕量化彈性，同樣是偷懶。
+
+### 模型五：全生命週期與邊界申報（Life Cycle and Boundary Declaration）
+
+**主張**：任何「環保／便宜／安全」的宣稱都依賴邊界劃在哪裡、時間算到哪一年。蘊含碳只算建材，
+運行碳算使用階段，兩者比例隨電網脫碳而翻轉；造價只算施工，維護與拆除才是公共財政的長期
+負擔。專業的做法不是選一個邊界藏起來，而是申報邊界並做敏感度分析。
+
+**機制**：Donella Meadows 1972 年參與的《The Limits to Growth》把資源、人口與污染放進同一
+個存量—流量（stock-and-flow）框架，示範了「邊界擴大後結論翻轉」的經典案例：單看工廠產出
+是增長，加上資源存量與污染存量就出現過衝（overshoot）。Rachel Carson 1962 年的
+《Silent Spring》則示範了化學物質跨越「農田邊界」進入食物鏈的後果。兩者的方法論遺產相同：
+先問邊界，再談最優。
+
+$$
+E_{\text{total}} = E_{\text{embodied}} + \sum_{y=1}^{N} E_{\text{operational},y}
++ E_{\text{end-of-life}}
+$$
+
+單位：E 為碳排放（kg CO₂e 或 t CO₂e），N 為使用年限（年）。
+算例（假設數字，僅示範算法）：某建築用混凝土 300 m³、假設排放因子 280 kg CO₂e/m³，
+蘊含碳約 84 t；鋼材 50 t、假設因子 1.8 t CO₂e/t，約 90 t；兩項合計約 174 t。
+若運行階段年排放 20 t、使用 50 年，運行碳合計 1,000 t，遠大於蘊含碳；但若電網在 20 年內
+深度脫碳、年排放降至 5 t 並維持，運行碳約為前段與後段之和、數量級降至數百噸，
+蘊含碳的相對重要性立刻上升。結論不是哪個數字「對」，而是：設計取捨（多用鋼換取低運行能耗
+是否值得）取決於你對未來電網的假設，必須把假設寫在計算書第一頁。
+
+**失效處**：邊界無限擴大會導致分析癱瘓（算到礦工的早餐）。實務上用「截斷準則」與重要性
+篩選控制範圍，並公開截斷點，讓審查者能挑戰——可挑戰性本身就是專業性的一部分。
+
 ```mermaid
 flowchart TD
-    Start[Problem] --> Q[Complexity]
-    Q -->|Low| Anal[Analytical solution]
-    Q -->|Medium| Semi[Semi-analytical]
-    Q -->|High| Num[Numerical FEM or FVM]
-    Q -->|Real system| Exp[Experimental]
-    Anal --> V[Verify with code]
-    Semi --> V
-    Num --> V
-    Exp --> V
-```
-
-### 2.3 Standards and codes
-ACI, AISC, Eurocode, building codes (IBC), industry best practices.
-
-## 3. Applications — Analysis techniques
-
-### 3.1 Statistical methods
-Monte Carlo, sensitivity, FOSM for uncertainty analysis.
-
-```mermaid
-graph TD
-    A[Input distribution] --> B[Sampling]
-    B --> C[MC simulation]
-    C --> D[Output statistics]
-    D --> E[Reliability index]
-    E --> F[Pass]
-    F --> G[Design OK]
-    F --> H[Redesign]
-```
-
-### 3.2 Optimization
-LP, NLP, gradient-based, metaheuristic, multi-objective Pareto.
-
-## 4. Design process
-
-### 4.1 Design workflow
-Concept → Preliminary → Detailed → Construction → Operation.
-
-### 4.2 Design criteria
-Safety (LRFD, ASD), serviceability, durability, sustainability.
-
-```mermaid
-graph LR
-    A[Requirements] --> B[Loads]
-    B --> C[Analysis]
-    C --> D[Design]
-    D --> E[Check]
-    E -->|Fail| B
-    E -->|Pass| F[Document]
-```
-
-## 5. Modern trends
-
-BIM integration, AI/ML in design, digital twins, sustainability, LCA, resilient design.
-
-```mermaid
-graph TD
-    A[Traditional] --> B[BIM era]
-    B --> C[AI-assisted]
-    C --> D[Digital twin]
-    D --> E[Autonomous design]
+  A[工程問題] --> B{守恆量是什麼}
+  B --> C[質量與濃度: 環境軌]
+  B --> D[力與能量: 力學軌]
+  B --> E[車輛與資金: 系統軌]
+  C --> F[本構關係: 擴散與反應]
+  D --> G[本構關係: 應力應變]
+  E --> H[本構類比: 速度密度與需求彈性]
+  F --> I[邊界條件與不確定性定價]
+  G --> I
+  H --> I
+  I --> J[全生命週期檢核與邊界申報]
 ```
 
 ---
 
-# 深度自測問題詳解（中英對照）
+## 3. 根本分歧（3 場，附各方最強論點）
 
-## 詳解 1: Derive core relationship
-**Q1.** Derive core relationship for Bilingual 概念對照.
-**Answer:** Starting from definitions, derive the key equation. Verify units and limits.
+選軌背後藏著三場沒有標準答案、但必須表態的分歧。以下每場都給出雙方最強版本（steelman），
+而不是稻草人。讀的時候請注意：你的立場會影響你選哪條軌、以及你在那條軌裡成為哪一種工程師。
 
-**Engineering implication:** Apply to design check, code compliance.
+### 分歧一：專精先行，還是通識先行？（Specialise Early vs. Breadth First）
 
-## 詳解 2: Identify failure mode
-**Answer:** List 3-5 failure modes, rank by likelihood × consequence.
+**專精先行的最強論點**：工程判斷力是「在同一類問題上被現實糾正多次」的產物。先修鏈的長度
+決定了深度上限：想在四年級做像樣的結構設計，材料力學、結構分析、混凝土與鋼結構必須依序
+完成，任何一年「探索」都直接吃掉鏈的尾端。MIT 把 Core 設為三選一、且 REs 也綁在軌道內，
+正是承認「深度需要制度保護，否則學分會被有趣但淺的課稀釋」。僱主與研究所招生看的也是可驗證
+的深度訊號：一條完整的先修鏈加一個 Capstone，比十門入門課更能證明你能交付。
 
-**Engineering implication:** Inform design, maintenance, monitoring.
+**通識先行的最強論點**：真實問題不按軌道切分。氣候適應同時需要水文、結構、能源與城市規劃；
+只懂一軌的工程師會把問題修剪成自己工具的形狀（拿著錘子看什麼都像釘子）。二年級學生對三個
+領域的認識都來自入門課的「廣告面」，在此時鎖定方向，鎖定的往往是教學魅力而非職業適配。
+更何況職業生涯長達四十年，產業邊界會移動，通識底座（數學、計算、經濟、寫作）才是可遷移的
+資產，專精知識的半衰期反而最短。
 
-## 詳解 3: Estimate order of magnitude
-**Answer:** Quick back-of-envelope check using characteristic values.
+**如何裁決（給自學者）**：看先修鏈長度與轉換成本。力學軌的鏈最長、最剛性，晚入場代價最高；
+系統軌的科目跨度大、鏈較鬆，晚轉入相對可行。因此「先通識、後專精」對有意系統軌的人成本低，
+對有意力學軌的人成本高。理性策略不是二選一，而是：二年級用試讀課做**有紀錄的實驗**（見
+詳解 2 的決策日誌），同時把三軌共同的數學與計算底座修滿——底座是唯一「選錯軌也不浪費」的
+投資。
 
-**Engineering implication:** Sanity check before detailed analysis.
+### 分歧二：模型可信到什麼程度？（Trust the Model vs. Distrust the Model）
 
-## 詳解 4: Compare to code requirement
-**Answer:** Apply ACI/AISC/Eurocode, compute utilization ratio.
+**信任模型的最強論點**：沒有模型就沒有設計。Hardy Cross 1930 年發表彎矩分配法
+（moment distribution），讓工程師在沒有電腦的年代也能手算超靜定框架；Stephen Timoshenko
+1934 年與 Goodier 合著《Theory of Elasticity》，把彈性力學整理成可教、可算的體系。現代
+有限元、計算流體力學與交通仿真延續同一信念：把假設寫成方程，方程至少是可檢查、可重現、
+可改進的，而直覺不可。規範中的分項係數更是用大量試驗與失效數據校準出來的集體模型，
+個人經驗無法替代其統計基礎。
 
-**Engineering implication:** Pass/fail design verification.
+**懷疑模型的最強論點**：模型錯的方式恰恰是它沒寫出來的部分。Nathan Newmark 1959 年提出
+結構動力學的數值積分方法（Newmark-β 法），推進了地震工程的計算能力；但地震災害的歷史
+反覆顯示，倒塌多源於模型外的因素——施工偷工、節點細節、土壤液化、維護缺失。環境模型同理：
+參數校準得再好，氣候非平穩會讓歷史數據失去代表性。懷疑派主張：模型輸出必須附帶「它沒算
+什麼」的清單，且關鍵決策要有獨立的手算數量級檢核與監測回饋，否則精度只是裝飾。
 
-## 詳解 5: Compute reliability
-**Answer:** $\beta = (\mu - R)/\sigma$ for lognormal, find P_f.
+**如何裁決**：兩派其實同意「用模型」，分歧在「用什麼態度讀輸出」。可操作的折衷是三件套：
+（1）每個模型結果附單位與數量級手算；（2）敏感度分析指出結論最依賴哪個假設；
+（3）為模型外失效預留冗餘與監測。能做到三件套的人，信任與懷疑就從立場之爭變成工作流程。
 
-**Engineering implication:** LRFD calibration, risk-informed design.
+### 分歧三：工程師是技術專家，還是社會行動者？（Technician vs. Civic Actor）
 
-## 詳解 6: Design optimization
-**Answer:** Define objective, constraints, solve via LP/NLP.
+**技術專家論的最強論點**：工程師的社會契約是「在給定目標下安全、經濟地交付」。目標由業主、
+法規與民主程序決定，工程師若把個人價值觀塞進設計，既越權又降低可問責性——出了事，責任
+邊界模糊。專業倫理守則強調能力範圍、誠實報告與公眾安全優先，這些都是技術性的美德，
+不需要工程師兼任社會改革者。把政治留給政治，工程的公信力恰恰來自中立與可驗證。
 
-**Engineering implication:** Cost-effective, sustainable design.
+**社會行動者論的最強論點**：目標從來不是「給定」的。修哪條路、保哪個社區、防洪標準定在
+多少年一遇，每個參數都分配了風險與資源，假裝中立只是把價值選擇藏進預設值。Jacobs 1961
+年批評的都市更新、Carson 1962 年揭露的農藥治理，傷害都發生在「技術上合規」的框架內。
+Ostrom 1990 年的研究更顯示，制度設計本身就是工程問題的一部分。既然選擇不可避免，
+工程師有責任把取捨攤開、讓受影響者參與，而不是用「業主要求」封口。
 
-## 詳解 7: Sensitivity analysis
-**Answer:** $\partial f/\partial x_i$, rank by importance.
+**如何裁決**：看決策的可逆性與分配效應。純技術參數（樑的配筋量）歸專家；涉及風險分配
+（防洪標準、路權分配、排放邊界）的參數，工程師的專業義務是呈現選項與後果、記錄假設、
+邀請審查——這不是越權，而是把技術專家論最珍視的「可問責性」真正落實。系統軌與環境軌的
+課程會反覆逼你面對這條線，力學軌則常在 Capstone 與倫理課才正面相遇；選軌前先想清楚你
+願意在哪種場合被質疑。
 
-**Engineering implication:** Identify critical parameters, reduce uncertainty.
-
-## 詳解 8: Life-cycle assessment
-**Answer:** Cradle-to-grave, compute GWP, embodied carbon.
-
-**Engineering implication:** Sustainable design, climate goals.
-
-## 詳解 9: Risk assessment
-**Answer:** Hazard × vulnerability × exposure, compute risk.
-
-**Engineering implication:** Resilience planning, mitigation.
-
-## 詳解 10: Communication
-**Answer:** Technical writing, visualization, presentation to stakeholders.
-
-**Engineering implication:** Effective engineering practice.
-
----
-
-## 📊 Diagram 1: Course Concept Map
 ```mermaid
-mindmap
-    root((Bilingual 概念對照))
-      Core
-        Concepts
-      Methods
-        Analytical
-        Numerical
-      Applications
-        Design
-        Analysis
-      Standards
-        ACI AISC
-      Modern
-        BIM AI
-```
-
-## 📊 Diagram 2: Method Selection
-```mermaid
-flowchart TD
-    A[Engineering problem] --> B[Type]
-    B -->|Static| C[Static analysis]
-    B -->|Dynamic| D[Modal, response spectrum]
-    B -->|Nonlinear| E[Newton-Raphson, arc-length]
-    C --> F[Linear elastic]
-    D --> G[Damping, mode shapes]
-    E --> H[Material or geometric]
-```
-
-## 📊 Diagram 3: Design Process
-```mermaid
-graph LR
-    A[Client need] --> B[Concept]
-    B --> C[Preliminary]
-    C --> D[Detailed]
-    D --> E[Construction]
-    E --> F[Operation]
-    F --> G[Decommission]
-```
-
-## 📊 Diagram 4: Risk-Reliability
-```mermaid
-graph TD
-    A[Uncertainty] --> B[Risk level]
-    B -->|Low| C[Deterministic]
-    B -->|Medium| D[Semi-probabilistic]
-    B -->|High| E[Full probabilistic]
-    C --> F[Factor of safety]
-    D --> G[LRFD partial factors]
-    E --> H[Monte Carlo, FORM]
-```
-
-## 📊 Diagram 5: Modern Tools
-```mermaid
-graph TD
-    A[Modern tools] --> B[BIM: Revit, ArchiCAD]
-    A --> C[FEA: ANSYS, ABAQUS]
-    A --> D[ML: Surrogate, optimization]
-    A --> E[OpenSees, SAP2000]
-    A --> F[Python ecosystem]
+sequenceDiagram
+  participant S as 學生 Student
+  participant T as 試讀課 Trial courses
+  participant D as 決策日誌 Decision log
+  participant C as CORE 先修鏈
+  participant R as REs 限制選修
+  participant K as Capstone
+  S->>T: 二年級三軌各試一科
+  T-->>D: 記錄被懲罰的粗心類型與興趣衰減
+  S->>D: 二年級末加權評分宣告軌道
+  D-->>C: 鎖定先修鏈順序
+  C->>R: CORE 打底後用 REs 加深或補短板
+  R->>K: 四年級整合設計與辯護
+  K-->>S: 帶著可驗證深度畢業或升學
 ```
 
 ---
 
-## 總結
+## 4. 五個 Deep Dive：把三條軌道拆開看
 
-1. **Core concepts** — Core concepts 嘅 foundation
-2. **Methods** — analytical + numerical + experimental
-3. **Applications** — design, analysis, retrofit
-4. **Standards** — codes, best practices
-5. **Future** — BIM, AI, sustainability, resilience
+### Deep Dive 1：Track 1 Environment — 從濃度到生態的尺度跳躍
 
-**自學建議** — Pair with: relevant textbook + MIT OCW + software tutorials (Python, FEA, BIM).
+環境軌的兩個子領域看似一軟一硬：環境生命科學研究微生物、藻類與食物鏈，流體與輸運工程
+研究水流、擴散與反應器。把它們綁在一起的，是**尺度跳躍**的能力：同一個氮原子，可以在
+細菌的酶裡（微米、秒）、在污水處理廠的曝氣池裡（十米、小時）、在河口的缺氧區裡（公里、
+季節）被追蹤。環境工程師的日常，就是在這些尺度之間搬運守恆方程，並承認每一層的本構關係
+都帶有生物學的不確定性——微生物群落會演化，速率常數不是常數。
+
+核心工具是停留時間與反應動力學的配對。反應池體積 V、流量 Q，平均停留時間 θ = V/Q；
+一階衰減下出水濃度隨 θ 指數下降。設計的第一步永遠是這條數量級關係，而不是先開軟體。
+
+$$
+\theta = \frac{V}{Q}, \qquad C_{\text{out}} = C_{\text{in}}\, e^{-k\theta}
+\ \text{（推流式反應器、一階衰減的理想化）}
+$$
+
+單位：V 為體積（m³），Q 為流量（m³/s 或 m³/day，須與 k 的時間單位一致），θ 為時間，
+C 為濃度（mg/L），k 為衰減速率（1/時間）。
+算例：Q = 1,000 m³/day、目標把某污染物從 100 mg/L 降到 10 mg/L、k = 0.5 /day，
+則需 θ = ln(10)/0.5 ≈ 4.61 day，V = Qθ ≈ 4,610 m³。若改用完全混合反應器（CSTR），
+同一目標需 θ = (C_in/C_out − 1)/k = 9/0.5 = 18 day，體積約 18,000 m³——近四倍。
+這個差距就是「流態假設值多少錢」的教科書例子：推流與全混的選擇，先於任何細部設計，
+就已決定工程造價的數量級。真實反應池介於兩者之間，用示蹤試驗測停留時間分佈（RTD）
+來定位，正是環境軌實驗課要教的手藝。
+
+適合誰：能接受「答案是一條帶信賴區間的曲線」的人；喜歡化學、生物與戶外數據；對法規
+（排放標準、飲用水標準）有耐心。不適合誰：需要每個問題都有唯一正確答案、對野外採樣的
+髒與慢零容忍的人。出路訊號：水處理、環境修復、氣候適應、公共衛生工程。
+
+### Deep Dive 2：Track 2 Mechanics & Materials — 荷載路徑的紀律
+
+力學軌的兩個子領域是同一枚硬幣的兩面：結構設計決定「力往哪裡走」，材料科學決定
+「路徑上的每一環能承受多少、如何變形、何時斷裂」。這條軌的紀律感最強，因為物理不談判：
+平衡方程不成立，結構就動給你看；應變協調不成立，裂縫就開給你看。
+
+入門的第一課通常是樑的撓度，因為它同時考驗荷載、跨度、剛度與使用性四件事：
+
+$$
+\delta_{\max} = \frac{5\, w L^4}{384\, E I}
+\ \text{（簡支樑、均布荷載、線彈性小撓度）}
+$$
+
+單位：δ 為跨中撓度（m），w 為均布荷載（N/m），L 為跨度（m），E 為彈性模量（Pa），
+I 為截面慣性矩（m⁴）。
+算例：w = 10 kN/m = 10,000 N/m，L = 6 m，鋼材 E = 200 GPa = 2×10¹¹ Pa，
+取 I = 8×10⁻⁵ m⁴，則 EI = 1.6×10⁷ N·m²，
+δ = 5 × 10,000 × 1,296 / (384 × 1.6×10⁷) = 6.48×10⁷ / 6.144×10⁹ ≈ 0.0105 m，
+即約 10.5 mm，約為跨度的 1/570。若使用性限值取 L/360 ≈ 16.7 mm，此樑合格；
+但注意 L 的四次方：跨度加倍、其他不變，撓度變 16 倍——這就是為什麼大跨度結構的
+控制因素常是剛度而非強度，也是為什麼「把樑做深一點」（I 隨高度三次方增長）
+比「換更高強度的鋼」（E 幾乎不變）有效得多。這個直覺值一整個學期的學費。
+
+材料子領域則追問 E 與強度背後的微觀機制：晶體缺陷、位錯運動、混凝土的水化與徐變、
+鋼材的脆性轉變溫度。設計規範裡的每個係數，背後都站著一批試驗與幾次事故。
+畢業後接 MEng SMD（原文指出的延續路徑）的人，會在這裡把彈性、塑性、穩定與動力學
+推到研究深度。
+
+適合誰：喜歡幾何與代數的確定性、願意為符號錯誤付出代價、對「親手算出安全裕度」
+有滿足感的人。不適合誰：對細節核對極度不耐煩、只想談概念不想算數字的人——
+這條軌的作業會精確地懲罰這種偏好。出路訊號：結構設計、橋梁、岩土、材料研發、
+檢測與加固。
+
+### Deep Dive 3：Track 3 Energy, Transportation & Societal Systems — 與人的行為建模
+
+系統軌的兩個子領域共享一個難題：被建模的對象會讀你的模型並改變行為。交通與城市系統
+研究出行選擇、路網均衡與土地使用反饋；能源系統研究發電組合、電網調度與需求響應。
+兩者的數學工具高度重疊：最佳化、隨機過程、博弈與均衡、統計推斷。
+
+能源側的第一個數字是容量因子，它決定「裝機容量」與「實際電量」之間的鴻溝：
+
+$$
+E_{\text{annual}} = P_{\text{rated}} \times 8760\ \text{h/yr} \times \text{CF}
+$$
+
+單位：E 為年發電量（MWh/yr，若 P 以 MW 計），P_rated 為額定功率，CF 為容量因子（無量綱，
+0–1）。算例：100 MW 太陽能電站、CF = 0.15，年發電量 = 100 × 8,760 × 0.15 =
+131,400 MWh，約 131 GWh；同容量、CF = 0.9 的電站年發電約 788 GWh，六倍之差。
+比較能源方案時只比「每 MW 造價」而不比「每 MWh 成本與時序價值」，是系統軌要根治的
+第一種業餘錯誤。第二種錯誤是忽略時序：光伏在正午的電與傍晚尖峰的電價值不同，
+儲能與需求響應的價格正來自這個差。
+
+交通側的對應紀律是均衡思維：每個用路者選自己的最短路徑，集體結果是 Wardrop 均衡
+（無人能靠單方面改道縮短時間）。政策評估因此不能只算「新路省了幾分鐘」，還要算
+誘發需求、土地使用遷移與分配效應（誰的通勤變短、誰的社區被切開）。這正是分歧三
+在系統軌每天上演的原因。
+
+適合誰：對數據、程式與政策介面有興趣、能接受「最優解依賴價值權重」的人。
+不適合誰：希望工程問題與政治完全切割的人。出路訊號：交通規劃、能源系統分析、
+城市數據、基礎設施投資與政策評估。
+
+### Deep Dive 4：三軌共同的計算底座 — 從手算到數值方法的階梯
+
+無論選哪一軌，現代 CEE 的工作流都是同一條階梯：手算數量級 → 解析模型 → 數值模型 →
+數據同化與監測回饋。跳過第一級直接開軟體，是三軌共同的頭號事故原因：軟體不會告訴你
+輸入的單位錯了三個數量級，它只會精確地算出錯誤答案。
+
+以明渠流速的 Manning 公式為例，手算一分鐘就能建立「這條渠大概多快」的感覺，
+之後任何數值模型若給出十倍偏差，立刻可疑：
+
+$$
+V = \frac{1}{n} R^{2/3} S^{1/2}
+$$
+
+單位：V 為平均流速（m/s），n 為糙率係數（s/m^(1/3)，工程上常作無量綱使用），
+R 為水力半徑（m），S 為能坡（無量綱，m/m）。
+算例：混凝土襯砌渠道 n = 0.013，R = 0.5 m，S = 0.001，
+V = (1/0.013) × 0.5^(2/3) × √0.001 ≈ 76.9 × 0.63 × 0.0316 ≈ 1.53 m/s。
+若斷面面積 2 m²，流量 Q = VA ≈ 3.1 m³/s。這個數字可以立刻拿去對照上游來水量：
+若設計洪水是 30 m³/s，這條渠差一個數量級，圖紙或單位必有一錯。手算的價值不在精度，
+在於它便宜、透明、且錯誤模式與軟體不同——兩種獨立方法互相核對，是工程品質的基本功。
+
+數值方法（有限元、有限體積、離散事件仿真、最佳化求解器）的進階紀律是驗證與確認
+（verification and validation）：驗證問「方程解對了嗎」（網格收斂、守恆檢查），
+確認問「方程選對了嗎」（與實驗／觀測對照）。把兩者混為一談，是研究生階段最常見的
+方法論錯誤，三軌皆然。
+
+### Deep Dive 5：Capstone 與畢業之後 — 整合、辯護與職業路徑
+
+原文路徑的終點是 Year 4 的 Capstone design / thesis，以及力學軌通往 MEng SMD 的延續。
+Capstone 的設計刻意模擬真實工程的「無唯一解」狀態：給定場地、預算、法規與利益相關者，
+團隊必須提出方案、算出關鍵數字、申報假設、並在質詢下辯護取捨。評分重心通常不在
+「方案是否最優」，而在「取捨是否可辯護、數字是否自洽、風險是否被點名」。
+
+這裡給自學者一個可遷移的訓練法：每學完一條軌道的一個子領域，就做一次「迷你 Capstone」——
+選一個真實場景（你家附近的河段、一座橋、一個路口、一棟樓的能源帳單），用該子領域的工具
+做一頁紙的分析：問題定義、守恆量、本構假設、邊界條件、數量級算例、不確定性清單、
+以及「如果我是審查者，我會先挑戰哪個假設」。一頁紙的限制強迫你分清主次，這正是
+Capstone 與職場溝通共同的核心技能。
+
+職業路徑上，三軌的畢業生分布在設計院、政府部門、公用事業、科技公司與研究所。
+需要提醒的是執照制度：許多司法管轄區要求結構、岩土等涉及公眾安全的設計由註冊工程師
+簽署，學位只是入場券，畢業後數年的受監督實務經驗與考試才是執照的門檻。選軌時若目標
+是簽署權，應查清目標地區的學歷認可與經驗要求，倒推課程選擇——這是詳解 9 的主題。
+
+```mermaid
+stateDiagram-v2
+  [*] --> 探索期: Year 2 試讀三軌
+  探索期 --> 已宣告: 二年級末決策
+  已宣告 --> 深化期: Year 3 CORE 先修鏈
+  深化期 --> 專精期: REs 加深或補短板
+  專精期 --> 整合期: Year 4 Capstone
+  整合期 --> 升學: MEng SMD 或其他研究所
+  整合期 --> 執業: 受監督實務與執照考試
+  探索期 --> 探索期: 記錄決策日誌再試一科
+```
+
+---
+
+## 5. 深度問題（10 條）
+
+以下問題沒有標準答案，但每條都能用本導讀的模型推進到「可辯護的立場」。建議在宣告軌道前
+逐條寫下你的初步答案，畢業前再讀一次，看自己的答案如何移動——移動的軌跡就是你的工程教育。
+
+1. 若三條軌道只能保留兩條，社會損失最小的是刪哪條？你的判準是人命、經濟、還是不可逆性？
+2. 安全係數應該由誰定：工程師、立法者、保險市場、還是受風險影響的社區？為什麼？
+3. 一個模型在歷史數據上校準得極好，但在氣候非平穩下失效——責任在建模者、使用者、還是數據？
+4. 誘發需求使擴容效益歸零時，工程師有義務在報告中點名嗎？即使業主不喜歡聽？
+5. 蘊含碳與運行碳的邊界應該由規範統一，還是由設計者申報並接受挑戰？兩者代價各是什麼？
+6. 冗餘設計花的是業主的錢、救的是陌生人的命——冗餘程度的倫理判準是什麼？
+7. 若 AI 能自動完成結構計算與交通仿真，工程師不可替代的部分剩下什麼？你的選軌如何對沖？
+8. 環境標準以「濃度」還是「總量」管制更公平？對上下游社區的分配效應有何不同？
+9. 執照制度保護公眾，還是保護行業？它對跨軌、跨國執業的阻礙如何權衡？
+10. 你願意為哪一種失敗負責到底：慢而分散的、快而集中的、還是系統層面的？這如何決定選軌？
+
+---
+
+## 6. 詳解 Solutions（10 條，附機制與算例）
+
+### 詳解 1：用加權評分宣告軌道 — 把感覺變成可審計的數字
+
+**機制**：選軌是多準則決策。先列準則（興趣持久度、先修鏈可行性、數學適配、職業目標、
+失敗形態耐受度），給權重，再對三軌逐項打分（1–5）。評分不是真理機器，它的價值在於
+強迫你把「我好像比較喜歡環境」拆成可爭辯的部件，並暴露權重才是真正的分歧所在。
+
+**算例**：某學生權重為興趣 0.3、鏈可行性 0.2、數學適配 0.2、職業目標 0.3。
+環境軌得分（5,4,3,4）→ 1.5+0.8+0.6+1.2 = 4.1；力學軌（3,3,5,3）→ 0.9+0.6+1.0+0.9 = 3.4；
+系統軌（4,4,4,5）→ 1.2+0.8+0.8+1.5 = 4.3。系統軌勝出，但與環境軌只差 0.2——這提示
+真正的決策點是「職業目標」權重是否該這麼高。做敏感度分析：若興趣權重升至 0.5、
+職業降至 0.1（其餘不變，總和須重新歸一），排名可能翻轉。能指出「我的選擇對哪個權重
+敏感」，比選擇本身更重要，因為它告訴你下一步該去收集什麼資訊（例如去實習驗證職業想像）。
+
+**工程含義**：同樣的加權評分法用於方案比選（橋型、水處理工藝、路網方案）。規範與招標
+文件常要求評分表公開，理由相同：讓價值判斷可審計，而不是藏在「綜合考慮」四個字裡。
+
+### 詳解 2：決策日誌 — 二年級試讀課如何真正產出資訊
+
+**機制**：試讀課的資訊價值取決於記錄方式。人對「我喜歡這科」的記憶會被期末成績與教師
+魅力污染（暈輪效應）。決策日誌要求每週記錄三件事：本週作業懲罰了哪種粗心、我是否自願
+多讀了課外材料、這科的問題型態（封閉解／開放設計／數據探索）讓我精力上升還是耗竭。
+
+**算例式判讀**：假設三科期末成績相同，但日誌顯示：環境科你自願追了兩篇河口缺氧的論文，
+力學科你只在考試前突擊、且對符號錯誤的挫敗感持續數天，系統科你享受數據作業但討厭
+小組政策辯論。那麼「興趣持久度」應給環境最高分，儘管成績打平——因為職業生涯獎勵的是
+自願投入的複利，而不是考試爆發力。反之，若日誌顯示你對環境科的野外採樣週週抱怨，
+那是「失敗形態耐受度」的負訊號，權重再高也要扣分。
+
+**工程含義**：這與工程監測同理：沒有事前定義的量測計劃，事後數據只能講故事。
+先定義指標，再收集證據，是三軌共同的研究紀律。
+
+### 詳解 3：先修鏈排程 — 為什麼宣告時機是數學問題
+
+**機制**：CORE 科目之間有先修依賴，構成有向無環圖（DAG）。完成時間的下限由最長路徑
+（關鍵路徑）決定，與你多努力無關，只與鏈長與開課學期有關。晚宣告的代價不是「少修一科」，
+而是關鍵路徑被推遲，尾端科目擠進畢業學期甚至延畢。
+
+**算例**：假設力學軌關鍵鏈為：材料力學（秋）→ 結構分析（春）→ 鋼結構（秋）→
+結構設計專題（春），共 4 學期且每科只在指定學期開。若二年級春季才修材料力學，
+鏈尾落在四年級春季，剛好壓線；若三年級秋季才開始，鏈尾推到畢業後一年。
+REs 再多也補不回來，因為它們不在關鍵路徑上。這解釋了原文路徑把「宣告」放在
+二年級末：那是讓最長鏈在畢業前走完的最後舒適時點。自學者應把目標軌道的先修圖畫出來，
+標出只在單一學期開的科目，那些是排程的「窄門」。
+
+**工程含義**：專案排程的關鍵路徑法（CPM）是同一數學。學會讀先修圖，等於提前學會
+讀施工進度圖——CEE 的課程設計本身就是教材。
+
+### 詳解 4：可靠度指標的敏感度 — 品質管制值多少錢
+
+**機制**：承模型三，β 對均值差與標準差的敏感度不同。當 σ_S（荷載離散）主導分母時，
+改善施工品質（降 σ_R）收益遞減；反之亦然。先算敏感度，再決定把錢花在「做得更強」
+還是「做得更一致」。
+
+**算例**：沿用 μ_R = 500、σ_R = 50、μ_S = 300、σ_S = 60（單位 kN），β ≈ 2.56。
+方案 A：加大截面使 μ_R 升至 550，β = 250/78.1 ≈ 3.20，P_f ≈ 0.069%。
+方案 B：品質管制使 σ_R 降至 25，β ≈ 3.08（模型三已算），P_f ≈ 0.10%。
+方案 C：荷載調查使 σ_S 降至 30（例如實測樓面活載而非套規範值），
+β = 200/√(2500+900) = 200/58.3 ≈ 3.43，P_f ≈ 0.030%——最便宜的方案（量測）
+反而最有效。結論：不確定性定價之後，「先量測、再加料」常常是理性順序。
+
+**工程含義**：既有結構評估、橋梁檢測、環境基線調查的價值都可用這條邏輯向業主解釋：
+資訊本身能買到安全裕度，而且通常比材料便宜。
+
+### 詳解 5：推流與全混之間 — 停留時間分佈如何修正設計
+
+**機制**：Deep Dive 1 算出理想推流需 4,610 m³、理想全混需 18,000 m³。真實反應池
+有死區與短流，實際表現介於兩者之間。用示蹤試驗測出口濃度隨時間的曲線，得到停留時間
+分佈，可估計「有效體積比」與短流程度，再決定是加導流牆（改善流態）還是加體積（硬擴容）。
+
+**算例**：若示蹤結果顯示有效體積只有名義體積的 60%，名義 4,610 m³ 的池實際只相當於
+2,766 m³ 推流，出水濃度 C = 100 × exp(−0.5 × 2.766) ≈ 100 × 0.251 ≈ 25 mg/L，
+達不到 10 mg/L 目標。此時加導流牆把有效比提升至 85%（有效體積約 3,919 m³），
+C ≈ 100 × exp(−1.96) ≈ 14 mg/L，仍差一點；再配合小幅擴容或提高 k（例如改善曝氣、
+溫度管理）即可達標。重點是診斷順序：先量流態，再決定花錢方式，避免把錢倒進死區。
+
+**工程含義**：同一邏輯適用於室內通風（換氣效率）、水庫沉降、交通瓶頸：名義容量與
+有效容量之間的差距，往往是改善的槓桿點。
+
+### 詳解 6：撓度控制與強度控制的分野 — 為什麼大跨度先輸給剛度
+
+**機制**：承 Deep Dive 2，撓度隨 L⁴ 增長，彎矩只隨 L² 增長（均布荷載下 M = wL²/8）。
+跨度放大時，撓度（使用性）比彎矩（強度）惡化得快。因此短跨構件常由強度控制，
+長跨構件常由剛度控制，設計策略隨之翻轉：前者換高強材料有效，後者必須改幾何（加深、
+預拱、改結構體系）。
+
+**算例**：原例 L = 6 m、δ ≈ 10.5 mm（L/570）、M_max = 10 × 36/8 = 45 kN·m。
+若跨度加倍至 12 m、w 與截面不變，M 變 4 倍至 180 kN·m，δ 變 16 倍至約 168 mm
+（L/71），遠超 L/360 ≈ 33 mm 的限值。即使換用兩倍強度的鋼材解決強度，E 不變、
+δ 仍是 168 mm，使用性依然不合格；把樑高加倍（I 約變 8 倍，粗略估計）則 δ 降至
+約 21 mm，合格。這就是為什麼橋梁與大跨屋蓋的圖紙上，幾何形態本身就是結構設計，
+材料牌號只是配角。
+
+**工程含義**：選軌的隱喻也成立：決定成敗的常是「結構」（先修鏈、習慣、環境），
+而不是「材料強度」（單次考試的爆發力）。
+
+### 詳解 7：誘發需求的均衡計算 — 擴容效益何時歸零
+
+**機制**：承模型四，需求是行程時間的函數。設需求彈性使流量隨時間下降而上升，
+均衡點由 BPR 曲線與需求曲線交點決定。評估擴容必須解聯立，而不是固定流量算省時。
+
+**算例（簡化）**：t₀ = 30 min，初始 v/c = 1.2，t ≈ 39.3 min。擴容使 c 提高 25%，
+若 v 不變，v/c = 0.96，t = 30 × [1 + 0.15 × 0.849] ≈ 33.8 min，省 5.5 min。
+但若需求對時間的彈性使 v 上升 15%，新 v/c = 1.2 × 1.15 / 1.25 = 1.104，
+t = 30 × [1 + 0.15 × 1.485] ≈ 36.7 min，只省 2.6 min——一半效益被誘發需求吃掉，
+且總車公里與排放上升。若同時實施擁堵費把 v 壓回原水平，則省時效益保全，
+收費收入還可補貼公交。結論不是「不要擴容」，而是「擴容必須與需求管理打包評估」，
+單獨評估擴容在方法上就是錯的。
+
+**工程含義**：能源側的反彈效應、水資源側的「節水後擴大灌溉面積」是同一機制。
+凡是供給側介入，都要問需求側如何回應。
+
+### 詳解 8：生命週期邊界的敏感度 — 電網假設如何翻轉設計結論
+
+**機制**：承模型五，蘊含碳是當下確定的排放，運行碳是未來數十年的流量，取決於電網
+脫碳速度。比較「高蘊含、低運行」與「低蘊含、高運行」兩方案時，結論隨電網假設翻轉，
+必須做情境分析而非單點結論。
+
+**算例（假設數字）**：方案甲蘊含碳 300 t、年運行碳初始 10 t；方案乙蘊含碳 150 t、
+年運行碳初始 16 t。若電網不脫碳，50 年總量：甲 = 300 + 500 = 800 t，
+乙 = 150 + 800 = 950 t，甲勝。若電網線性脫碳、20 年後運行碳降為零（簡化），
+運行碳總量約為三角形面積：甲 ≈ 0.5 × 10 × 20 = 100 t，總量 400 t；
+乙 ≈ 0.5 × 16 × 20 = 160 t，總量 310 t，乙勝。同一對方案，結論完全翻轉。
+專業報告應同時呈現兩種情境，並指出「若相信快速脫碳，選乙；若不信，選甲」，
+把判斷交還給決策者，而不是用單一假設偷渡結論。
+
+**工程含義**：折現率對成本效益分析的作用相同：參數即價值判斷。申報參數、
+呈現敏感度，是工程師對抗「假設偷渡」的唯一武器。
+
+### 詳解 9：執照與學歷認可 — 倒推課程選擇
+
+**機制**：執業資格通常由三段組成：認可學位、受監督實務經驗、專業考試。
+三軌中力學軌（尤其結構、岩土）與公眾安全的簽署責任綁得最緊，學歷認可的細節
+（例如是否修滿指定的結構設計學分）直接影響畢業後能否進入執照通道。
+環境與系統軌的執照需求因地區與職位而異，許多崗位以研究所學位或專業認證為門檻。
+
+**算例式規劃**：假設目標地區要求認可學位中包含若干設計學分，而你的 REs 恰好可以
+用來補齊——那麼 REs 的選擇就不是自由選修，而是執照倒推的結果：102–126 Units 中
+約 8–12 Units（約一科）應預留給認可要求。反之，若目標是研究所，REs 應倒推
+目標實驗室的先修（例如進階力學、統計、程式）。兩種倒推都比「哪科時間表比較好」
+更值得決定 REs 的去向。原文指出 MEng SMD 是力學軌的延續，正是這種倒推的範例：
+先定終點，再排路徑。
+
+**工程含義**：基礎設施規劃同理：先定服務標準與法規邊界，再談方案。順序顛倒，
+是新手與資深者最穩定的區別。
+
+### 詳解 10：把三軌裝回同一個專案 — 氣候適應的整合演練
+
+**機制**：真實專案同時動用三軌。以沿海社區防洪為例：環境軌算降雨—逕流與水質
+（暴雨把污染物沖入海灣），力學軌算堤防與泵站的結構與地基（有效應力、滲流、抗震），
+系統軌算疏散路網、保險定價與土地使用管制（堤防效應下 floodplain 開發是否被誘發）。
+任何一軌缺席，專案都會以該軌的失敗形態出事。
+
+**算例（數量級）**：設計暴雨 100 mm/hr、匯水面積 2 km²、逕流係數 0.8，
+洪峰流量用合理化公式 Q = CiA：i = 100 mm/hr ≈ 2.78×10⁻⁵ m/s，
+A = 2×10⁶ m²，Q ≈ 0.8 × 2.78×10⁻⁵ × 2×10⁶ ≈ 44.4 m³/s。
+這個流量決定泵站與渠道規模（環境＋流體）；堤防高度還要加海平面上升與波浪爬高，
+地基承載與滲流穩定決定斷面（力學）；而「保護標準定為多少年一遇、保護誰、
+保費如何分攤」決定專案能否通過審批與融資（系統）。一頁紙寫完這三段，
+你就完成了迷你 Capstone 的骨架。
+
+$$
+Q = C\, i\, A
+$$
+
+單位：Q 為洪峰流量（m³/s），C 為逕流係數（無量綱），i 為降雨強度（m/s），
+A 為匯水面積（m²）。合理化公式適用於小流域與初步估算，大流域須用水文模型
+並申報其假設——這正是模型二與模型五的共同提醒：公式的適用域就是它的邊界申報。
+
+**工程含義**：選軌是選主修，不是選眼罩。畢業後最有價值的工程師，往往是能在自己
+軌道深耕、同時聽得懂另外兩軌語言的人。本導讀的三軌對照表，就是為這種雙語能力
+打的底。
+
+```mermaid
+gantt
+  title 四年自學與選軌時程 Four-year plan
+  dateFormat YYYY-MM
+  section 探索
+  三軌試讀與決策日誌 :a1, 2026-09, 9M
+  宣告軌道 :milestone, 2027-05, 0d
+  section 深化
+  CORE 先修鏈 :a2, 2027-09, 18M
+  REs 加深與補短板 :a3, 2028-09, 12M
+  section 整合
+  Capstone 設計與辯護 :a4, 2029-09, 9M
+  升學或執業申請 :a5, 2030-01, 5M
+```
+
+```mermaid
+pie title Core 學分結構示意 Units composition
+  "CORE 核心下限 54" : 54
+  "REs 限制選修下限 48" : 48
+  "策略儲備空間約 24" : 24
+```
